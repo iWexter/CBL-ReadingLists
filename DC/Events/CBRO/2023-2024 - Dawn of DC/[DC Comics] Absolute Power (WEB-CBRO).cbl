@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ReadingList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <Name>[DC Comics] Absolute Power (WEB-CBRO)</Name>
-<NumIssues>32</NumIssues>
+<NumIssues>33</NumIssues>
 <Books>
 <Book Series="Absolute Power: Ground Zero" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="158622" Issue="1061067" />
 </Book>
 <Book Series="Absolute Power 2024 FCBD Special Edition" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="158027" Issue="1054262" />
+</Book>
+<Book Series="Green Arrow" Number="13" Volume="2023" Year="2024">
+<Database Name="cv" Series="149738" Issue="1060753" />
 </Book>
 <Book Series="Absolute Power" Number="1" Volume="2024" Year="2024">
 <Database Name="cv" Series="158685" Issue="1061832" />
